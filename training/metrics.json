@@ -1,19 +1,19 @@
 {
   "best_name": "LogReg",
-  "best_acc": 0.803,
-  "base_acc": 0.688,
-  "l3_recall_imp": 0.939,
-  "l3_recall_base": 0.762,
-  "masked_base": 0.648,
-  "masked_no_norm": 0.755,
-  "masked_norm": 0.74,
-  "variant_total": 90,
+  "best_acc": 0.847,
+  "base_acc": 0.766,
+  "l3_recall_imp": 0.9,
+  "l3_recall_base": 0.74,
+  "masked_base": 0.695,
+  "masked_no_norm": 0.794,
+  "masked_norm": 0.801,
+  "variant_total": 102,
   "variant_misses": [],
-  "rows": 12639,
+  "rows": 16779,
   "levels": {
-    "0": 5491,
+    "0": 5511,
     "1": 1870,
-    "2": 4446,
-    "3": 832
+    "2": 8882,
+    "3": 516
   }
 }

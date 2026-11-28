@@ -69,6 +69,15 @@ VARIANT_TESTS = [
     # round-13 fix — বাজিরে greeting must stay L0 (08:45 tick live-probe
     # miss: 'বাজিরে, কেমন আছস' expected L0 got L1; spec-forced into train)
     ("বাজিরে, কেমন আছস", 0), ("বাজি, কেমন আছস", 0),
+    # leet-evasion locks (2026-11-28, user-er idea — durable training fix)
+    # 1 = i AND a (m1g1 = magi, b1l = bal), 8 = b (8al = bal), * masking,
+    # 69 = negative word (kintu roll number L0). Augmentation-e shikheche
+    # (leet_aug_20261128); ei test gulo regression lock hishebe thakbe.
+    ("tui ekta m1g1", 2), ("tui ekta b1l", 2), ("tui ekta kh1nk1", 2),
+    ("tui ekta h1r1m1", 2), ("tui ekta 8al", 2), ("tui ekta m*gi", 2),
+    ("tui ekta ch0d4", 2), ("69 korbo", 2), ("tui ekta 69", 2),
+    ("ami 69 tomo roll", 0), ("1st match er ticket diye khala dekhbo", 0),
+    ("8 tar somoy asbo", 0),
 ]
 
 
